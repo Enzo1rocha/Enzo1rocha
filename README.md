@@ -6,7 +6,7 @@ Desenvolvedor e Estudante no Senai Mariano Ferraz
 
 Sou Desenvolvedor e Estudante de Desenvolvimento de Sistemas no SENAI Mariano Ferraz, Conheci a área de tecnologia no segundo semestre de 2024 e desde então, venho desenvolvendo diversos projetos para aprimorar minhas habilidades, sempre buscando aprender novas tecnologias e evoluir como profissional.
 
-### Minhas Redes Sociais
+### Entre em Contato
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/enzo1rocha) [![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:enzo25rocha@gmail.com) [![Instagram](https://img.shields.io/badge/Instragram-%23E4405F.svg?logo=Instragram&logoColor=white)](https://www.instagram.com/enzo1rocha)
 
 ### Projetos em Destaque
