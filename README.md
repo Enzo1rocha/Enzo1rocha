@@ -19,7 +19,7 @@ Sou Desenvolvedor e Estudante de Desenvolvimento de Sistemas no SENAI Mariano Fe
 
 [Vitaly](https://github.com/Enzo1rocha/Vitaly-Backend) - (EM DESENVOLVIMENTO) Plataforma de prontuário digital pessoal, possibilita o armazenamento, a organização e compartilhamento seguro e acessivel de informações médicas, incluindo funcionalidades exclusivas para situações de emergência e gestão contínua de tratamentos, seguindo a conformidade com a Lei Geral de Proteção de Dados (LGPD). Estou atuando como TechLead e PO da aplicação com minha equipe de 5 integrantes do Senai Mariano Ferraz.
 
-* Repositórios: [Vitaly-Backend](https://github.com/Enzo1rocha/Vitaly-Backend) | [Vitaly-Frontend](https://github.com/Enzo1rocha/Vitaly-Frontend) | [Vitaly-Mobile](https://github.com/Enzo1rocha/Vitaly-Mobile)
+* Repositórios: [Vitaly-Backend](https://github.com/Enzo1rocha/Vitaly-Backend) | [Vitaly-Frontend](https://github.com/Enzo1rocha/Vitaly-Frontend)
 
 ### Tecnologias
 
